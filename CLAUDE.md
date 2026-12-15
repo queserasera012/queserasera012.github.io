@@ -38,7 +38,7 @@
 ## アプリごとのリンク（SNS に貼る）
 
 `https://queserasera012.github.io/?app=<key>&from=<x|ig|tt|th|note>` で、その札が開いた状態で出る（`#<key>` も同じ）。GA に `app_link` が送られる。
-key は札の id：hatena / kirigami / manabi / karakuri / sansu3 / basket / tiny / bounce / aruquest / diner / gokaku / kanji / pass720（足したら ここにも足す）
+key は札の id：hatena / kirigami / manabi / karakuri / sansu3 / basket / tiny / bounce / aruquest / diner / gokaku / kanji / pass720 / kuma（足したら ここにも足す）
 
 ### シリーズは 1枚の札にまとめる（2026-11-26）
 
