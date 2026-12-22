@@ -240,6 +240,7 @@ html[lang="en"] [data-en]{display:revert}
       <p class="desc" data-ja>子どもと いっしょに遊べる知育アプリから、大人が ひと息つけるゲーム、LINE スタンプまで。</p>
       <p class="desc" data-en>Learning apps to play with your kids, cozy games for grown-ups, and LINE stickers.</p>
     <div class="icons">
+      <a href="#hondana" aria-label="よんだ本だな / BookSelf"><img src="img/hondana-icon.png" alt="" width="64" height="64"></a>
       <a href="#futaripon" aria-label="ふたりで ぽん / Futari Pon"><img src="img/futaripon-icon.png" alt="" width="64" height="64"></a>
       <a href="#hatena" aria-label="はてなさがし"><img src="img/hatena-icon.png" alt="" width="64" height="64"></a>
       <a href="#kirigami" aria-label="ひらいて きりがみ / Unfold! Kirigami"><img src="img/kirigami-icon.png" alt="" width="64" height="64"></a>
@@ -270,8 +271,29 @@ html[lang="en"] [data-en]{display:revert}
     <button type="button" data-f="game" aria-pressed="false"><span data-ja>ゲーム</span><span data-en>Games</span></button>
     <button type="button" data-f="adult" aria-pressed="false"><span data-ja>おとな</span><span data-en>Grown-ups</span></button>
   </div>
-  <p class="lead kidsnote" data-ja>こどもと遊ぶアプリは 広告なし・データの収集なし。</p><p class="lead kidsnote" data-en>Kids apps: no ads, no data collected.</p>
+  <p class="lead kidsnote" data-ja>こどもと遊ぶアプリは どれも 広告なし。</p><p class="lead kidsnote" data-en>Kids apps: no ads.</p>
   <div class="grid">
+  <article class="app" data-group="kids" id="hondana" style="--c:#e0a100">
+    <div class="app-head">
+      <img src="img/hondana-icon.png" alt="" width="76" height="76">
+      <div>
+        <h3><span data-ja>よんだ本だな</span><span data-en>Yonda Hondana (BookSelf)</span></h3>
+        <p class="one" data-ja>読んだ本を ひつじのメメに教えて、伝える力を育てる 読書記録</p><p class="one" data-en>A kids' reading log: tell Mei-Mei the sheep about the books you read</p>
+        <div class="tags"><span class="tag hot new" data-ja>新しく公開</span><span class="tag hot new" data-en>New</span><span class="tag">iPhone / iPad</span><span class="tag" data-ja>小学生の 読書記録</span><span class="tag" data-en>Reading log for kids</span><span class="tag" data-ja>日本語 / English</span><span class="tag" data-en>English / 日本語</span><span class="tag" data-en>Japan App Store only</span></div>
+      </div>
+    </div>
+    <div class="actions">
+      <a class="btn" href="https://apps.apple.com/jp/app/id6848162816?pt=129460223&ct=lp&mt=8"><svg viewBox="0 0 24 24"><use href="#apple"/></svg><span data-ja>App Store で見る</span><span data-en>View on the App Store</span></a>
+      <button type="button" class="btn ghost more-btn" aria-expanded="false"><span data-ja>くわしく</span><span data-en>More</span></button>
+    </div>
+    <div class="more" hidden>
+    <p class="desc" data-ja>本のバーコードを読むと、自分の本だなに背表紙が並びます。聞き手のメメは 本のことを何も知らないので、子どもが 自分のことばで教えます。教えるとシールがもらえて、へやに ともだちが来ます。きょうだいごとの本だな・読書通帳つき。広告なし。記録は ずっと無料で、AI の聞き返しは おうちのかたが入れたときだけ（7日間おためし・月3冊まで無料、それ以上は購読）。</p>
+    <p class="desc" data-en>Scan a book's barcode and its spine joins your own shelf. Mei-Mei knows nothing about the book, so the child explains it in their own words, earning stickers and new friends for the room. Separate shelves for siblings and a reading passbook. No ads. Logging is always free; AI follow-up questions are opt-in by a parent (7-day trial, 3 books a month free, then a subscription). Japan App Store only for now.</p>
+    <div class="shots">
+      <img loading="lazy" src="img/hondana-ja-1.jpg" alt="" width="480" height="1043"><img loading="lazy" src="img/hondana-ja-2.jpg" alt="" width="480" height="1043"><img loading="lazy" src="img/hondana-ja-3.jpg" alt="" width="480" height="1043"><img loading="lazy" src="img/hondana-ja-4.jpg" alt="" width="480" height="1043">
+    </div>
+    </div>
+  </article>
   <article class="app" data-group="kids" id="futaripon" style="--c:#e8594f">
     <div class="app-head">
       <img src="img/futaripon-icon.png" alt="" width="76" height="76">
@@ -453,7 +475,7 @@ html[lang="en"] [data-en]{display:revert}
       <div>
         <h3><span data-ja>くまが くるまえに</span><span data-en>Save the Cake!</span></h3>
         <p class="one" data-ja>親子で 英単語を 出しあって 当てる。まちがえると くまが ケーキに 近づく</p><p class="one" data-en>Take turns hiding English words. Every wrong guess brings the bear closer to the cake</p>
-        <div class="tags"><span class="tag hot new" data-ja>新しく公開</span><span class="tag hot new" data-en>New</span><span class="tag">iPhone / iPad</span><span class="tag" data-ja>親子で 英単語</span><span class="tag" data-en>Word game for two</span><span class="tag" data-ja>日本語 / English</span><span class="tag" data-en>English / 日本語</span></div>
+        <div class="tags"><span class="tag">iPhone / iPad</span><span class="tag" data-ja>親子で 英単語</span><span class="tag" data-en>Word game for two</span><span class="tag" data-ja>日本語 / English</span><span class="tag" data-en>English / 日本語</span></div>
       </div>
     </div>
     <div class="actions">
@@ -653,6 +675,7 @@ html[lang="en"] [data-en]{display:revert}
     <a href="https://queserasera012.github.io/images/kirigami/privacy.html"><span data-ja>ひらいて きりがみ</span><span data-en>Unfold! Kirigami</span> Privacy</a>
     <a href="https://queserasera012.github.io/images/manabi/privacy.html"><span data-ja>まなびクエスト</span><span data-en>Manabi Quest</span> Privacy</a>
     <a href="https://queserasera012.github.io/images/karakuri/privacy.html"><span data-ja>からくり工房</span><span data-en>Moco's Workshop</span> Privacy</a>
+    <a href="https://queserasera012.github.io/images/hondana/privacy.html"><span data-ja>よんだ本だな</span><span data-en>BookSelf</span> Privacy</a>
     <a href="https://queserasera012.github.io/images/futaripon/privacy.html"><span data-ja>ふたりで ぽん</span><span data-en>Futari Pon</span> Privacy</a>
     <a href="https://queserasera012.github.io/images/sansu3/privacy.html"><span data-ja>3びょうさんすう</span><span data-en>3-Second Math</span> Privacy</a>
     <a href="https://queserasera012.github.io/images/pitatto-basket/privacy.html"><span data-ja>ピタッとバスケ</span><span data-en>Pitatto Basket</span> Privacy</a>
